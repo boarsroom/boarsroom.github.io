@@ -66,8 +66,7 @@
 .policy-content a,
 .footer-links a {
   color: #b6822d;
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  text-decoration: none;
 }
 
 .policy-content a:hover,
